@@ -9,6 +9,8 @@ from . import config
 from .health_check import health_check_loop
 from .load_balancer import LoadBalancer
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("gateway.main")
 

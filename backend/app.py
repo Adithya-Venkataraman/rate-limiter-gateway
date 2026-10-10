@@ -4,6 +4,8 @@ import time
 
 from fastapi import FastAPI
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 SERVER_NAME = os.environ.get("SERVER_NAME", "unknown-backend")
